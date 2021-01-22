@@ -1,5 +1,5 @@
 * [OC](https://github.com/Dongxi729/zdx.github.io/wiki/OC)
-* Swift
+* [Swift](https://github.com/Dongxi729/zdx.github.io/wiki/Swift)
 * SwiftUI
 ***
 
