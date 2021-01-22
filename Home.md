@@ -1,2 +1,1 @@
-Welcome to the zdx.github.io wiki!
-![测试](https://wangpei.ink/img/post1-content.png)
+[测试外链](https://juejin.cn/post/6919370331811479559)
